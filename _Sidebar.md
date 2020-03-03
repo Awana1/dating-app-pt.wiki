@@ -1,4 +1,4 @@
-* [Home]()
+* [Home](https://github.com/Awana1/dating-app-pt/wiki)
 
 * [Project-Tech]()
   * [Week 1 - Styleguide](https://github.com/Awana1/dating-app-pt/wiki/Styleguide)
